@@ -1,0 +1,11 @@
+# Build
+/vendor/
+
+# Symlinks to config/config.json
+/config/android.json
+/config/ios.json
+
+# Language files written automatically by TranslateWiki
+/**/i18n/**/*.json
+!/**/i18n/**/en.json
+!/**/i18n/**/qqq.json
