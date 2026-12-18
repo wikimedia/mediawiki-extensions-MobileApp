@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"tag-mobile_app_edit": "موبائل ویب سائٹ توں تبدیلی"
+	"tag-mobile_app_edit": "موبائل ویب سائٹ توں تبدیلی",
+	"abusefilter-edit-builder-vars-user-app": "بھانویں ورتکار موبائل ایپ توں ترمیم کریندا پئے ($1)"
 }
